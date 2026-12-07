@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Birdscape | About & Contact</title><link rel="stylesheet" href="css/style.css"></head><body>
+
+<header class="site-header">
+  <a class="brand" href="index.html">🐦 Birdscape</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="categories.html">Categories</a>
+    <a href="species.html">Species</a>
+    <a href="habitats.html">Habitats</a>
+    <a href="quiz.html">Bird Quiz</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+
+<main>
+  <section class="page-banner"><p class="eyebrow">OUR LITTLE PROJECT</p><h1>About Birdscape</h1><p>Learning about birds helps us appreciate and protect the natural world.</p></section>
+  <section class="section two-column">
+    <div><p class="eyebrow">ABOUT THE WEBSITE</p><h2>Why Birdscape?</h2><p>Birdscape is an educational bird species identification guide. It introduces different bird categories, describes their characteristics, explores their habitats and shares simple identification tips.</p><p>The aim is to encourage curiosity about birds and remind visitors to observe wildlife responsibly.</p><h3>How to identify a bird</h3><ol class="tips"><li>Observe its size and body shape.</li><li>Notice the colours and patterns of its feathers.</li><li>Look at the shape and length of its beak.</li><li>Notice where it is found and what it is doing.</li><li>Listen to its call from a respectful distance.</li></ol></div>
+    <div class="form-box"><h2>Contact Us</h2><p>Have a question or suggestion? Send a message.</p>
+      <form id="contactForm" onsubmit="return validateForm()">
+        <label for="name">Full Name</label><input type="text" id="name" placeholder="Enter your name">
+        <label for="email">Email Address</label><input type="email" id="email" placeholder="Enter your email">
+        <label for="subject">Subject</label><select id="subject"><option value="">Choose a subject</option><option>Bird information</option><option>Website feedback</option><option>Other</option></select>
+        <label for="message">Message</label><textarea id="message" rows="4" placeholder="Write your message"></textarea>
+        <button class="button" type="submit">Submit Message</button>
+        <p id="formMessage" class="feedback" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p><strong>Birdscape</strong> — Explore the World, One Wing at a Time.</p>
+  <p>Created as a Web Development project.</p>
+</footer>
+<script src="js/main.js"></script>
+
+<script src="js/form.js"></script>
+</body></html>

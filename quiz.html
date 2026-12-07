@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Birdscape | Bird Quiz</title><link rel="stylesheet" href="css/style.css"></head><body>
+
+<header class="site-header">
+  <a class="brand" href="index.html">🐦 Birdscape</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="categories.html">Categories</a>
+    <a href="species.html">Species</a>
+    <a href="habitats.html">Habitats</a>
+    <a href="quiz.html">Bird Quiz</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+
+<main>
+  <section class="page-banner"><p class="eyebrow">A LITTLE CHALLENGE</p><h1>Bird Knowledge Quiz</h1><p>Answer these simple questions and test what you have learned.</p></section>
+  <section class="section">
+    <div class="quiz-box">
+      <p id="questionNumber" class="eyebrow">QUESTION 1 OF 5</p>
+      <h2 id="question">Which bird is known for its beautiful colourful train feathers?</h2>
+      <div id="answers" class="answer-list">
+        <button class="answer" onclick="checkAnswer(0)">Eagle</button>
+        <button class="answer" onclick="checkAnswer(1)">Peacock</button>
+        <button class="answer" onclick="checkAnswer(2)">Sparrow</button>
+        <button class="answer" onclick="checkAnswer(3)">Owl</button>
+      </div>
+      <p id="feedback" class="feedback"></p>
+      <button id="nextButton" class="button" onclick="nextQuestion()" style="display:none;">Next Question</button>
+      <p id="score" class="score">Score: 0</p>
+      <button id="restartButton" class="button secondary" onclick="restartQuiz()" style="display:none;">Try Again</button>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p><strong>Birdscape</strong> — Explore the World, One Wing at a Time.</p>
+  <p>Created as a Web Development project.</p>
+</footer>
+<script src="js/main.js"></script>
+
+<script src="js/quiz.js"></script>
+</body></html>

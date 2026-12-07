@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<birdGuide>
+    <bird id="B001">
+        <name>Rose-ringed Parakeet</name>
+        <scientificName>Psittacula krameri</scientificName>
+        <category>Parrot</category>
+        <habitat>Woodlands, parks and towns</habitat>
+        <diet>Seeds, fruits and nuts</diet>
+    </bird>
+    <bird id="B002">
+        <name>House Sparrow</name>
+        <scientificName>Passer domesticus</scientificName>
+        <category>Songbird</category>
+        <habitat>Villages, towns and gardens</habitat>
+        <diet>Seeds and small insects</diet>
+    </bird>
+    <bird id="B003">
+        <name>Common Kingfisher</name>
+        <scientificName>Alcedo atthis</scientificName>
+        <category>Water bird</category>
+        <habitat>Rivers, lakes and streams</habitat>
+        <diet>Small fish and aquatic insects</diet>
+    </bird>
+    <bird id="B004">
+        <name>Barn Owl</name>
+        <scientificName>Tyto alba</scientificName>
+        <category>Nocturnal bird</category>
+        <habitat>Farmland, barns and open country</habitat>
+        <diet>Small mammals and insects</diet>
+    </bird>
+    <bird id="B005">
+        <name>Indian Peafowl</name>
+        <scientificName>Pavo cristatus</scientificName>
+        <category>Ground bird</category>
+        <habitat>Forest edges and grasslands</habitat>
+        <diet>Seeds, plants and insects</diet>
+    </bird>
+    <bird id="B006">
+        <name>Golden Eagle</name>
+        <scientificName>Aquila chrysaetos</scientificName>
+        <category>Bird of prey</category>
+        <habitat>Mountains, forests and open country</habitat>
+        <diet>Small mammals, birds and carrion</diet>
+    </bird>
+    <bird id="B007">
+        <name>Indian Roller</name>
+        <scientificName>Coracias benghalensis</scientificName>
+        <category>Perching bird</category>
+        <habitat>Open fields, farmland and light woodland</habitat>
+        <diet>Insects, lizards and small frogs</diet>
+    </bird>
+    <bird id="B008">
+        <name>Asian Koel</name>
+        <scientificName>Eudynamys scolopaceus</scientificName>
+        <category>Cuckoo</category>
+        <habitat>Gardens, parks and tree-lined areas</habitat>
+        <diet>Fruits, berries and insects</diet>
+    </bird>
+    <bird id="B009">
+        <name>Red-vented Bulbul</name>
+        <scientificName>Pycnonotus cafer</scientificName>
+        <category>Songbird</category>
+        <habitat>Scrub, gardens and villages</habitat>
+        <diet>Fruits, flower nectar and insects</diet>
+    </bird>
+    <bird id="B010">
+        <name>Common Myna</name>
+        <scientificName>Acridotheres tristis</scientificName>
+        <category>Songbird</category>
+        <habitat>Cities, villages and farmland</habitat>
+        <diet>Insects, fruits, grains and scraps</diet>
+    </bird>
+    <bird id="B011">
+        <name>Oriental Magpie-Robin</name>
+        <scientificName>Copsychus saularis</scientificName>
+        <category>Songbird</category>
+        <habitat>Gardens, parks and forest edges</habitat>
+        <diet>Insects, worms and small fruits</diet>
+    </bird>
+    <bird id="B012">
+        <name>Black Kite</name>
+        <scientificName>Milvus migrans</scientificName>
+        <category>Bird of prey</category>
+        <habitat>Cities, rivers and open country</habitat>
+        <diet>Carrion, fish and small animals</diet>
+    </bird>
+    <bird id="B013">
+        <name>Greater Flamingo</name>
+        <scientificName>Phoenicopterus roseus</scientificName>
+        <category>Water bird</category>
+        <habitat>Lagoons, salt lakes and shallow wetlands</habitat>
+        <diet>Algae, small crustaceans and insects</diet>
+    </bird>
+    <bird id="B014">
+        <name>Grey Heron</name>
+        <scientificName>Ardea cinerea</scientificName>
+        <category>Water bird</category>
+        <habitat>Wetlands, rivers and lake edges</habitat>
+        <diet>Fish, frogs and small animals</diet>
+    </bird>
+    <bird id="B015">
+        <name>Sarus Crane</name>
+        <scientificName>Antigone antigone</scientificName>
+        <category>Water bird</category>
+        <habitat>Marshes, wetlands and paddy fields</habitat>
+        <diet>Roots, seeds, insects and small animals</diet>
+    </bird>
+    <bird id="B016">
+        <name>Eurasian Hoopoe</name>
+        <scientificName>Upupa epops</scientificName>
+        <category>Ground bird</category>
+        <habitat>Open ground, orchards and gardens</habitat>
+        <diet>Insects and grubs from the soil</diet>
+    </bird>
+    <bird id="B017">
+        <name>Great Hornbill</name>
+        <scientificName>Buceros bicornis</scientificName>
+        <category>Forest bird</category>
+        <habitat>Dense evergreen forests</habitat>
+        <diet>Fruits, small animals and insects</diet>
+    </bird>
+    <bird id="B018">
+        <name>Rock Pigeon</name>
+        <scientificName>Columba livia</scientificName>
+        <category>Urban bird</category>
+        <habitat>Cities, cliffs and old buildings</habitat>
+        <diet>Grains, seeds and scraps</diet>
+    </bird>
+    <bird id="B019">
+        <name>Spotted Owlet</name>
+        <scientificName>Athene brama</scientificName>
+        <category>Nocturnal bird</category>
+        <habitat>Villages, farmland and old trees</habitat>
+        <diet>Insects, lizards and small rodents</diet>
+    </bird>
+    <bird id="B020">
+        <name>Purple Sunbird</name>
+        <scientificName>Cinnyris asiaticus</scientificName>
+        <category>Nectar feeder</category>
+        <habitat>Gardens, scrub and open woodland</habitat>
+        <diet>Flower nectar and small insects</diet>
+    </bird>
+</birdGuide>

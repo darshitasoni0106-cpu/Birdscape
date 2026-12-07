@@ -1,0 +1,16 @@
+BIRDSCAPE - QUICK START
+
+1. Extract the ZIP file.
+2. Open the Birdscape folder in Visual Studio Code.
+3. Open index.html with Live Server.
+4. Use the navigation menu to visit all six pages.
+5. On Species, try searching for "owl" or "parrot".
+6. On Species, click "Load XML Data" to demonstrate the XML file.
+7. On Bird Quiz, answer all five questions.
+8. On About, test the contact form with empty and completed fields.
+
+IMPORTANT:
+- Internet is needed for the bird photographs.
+- Live Server is needed for the XML fetch feature.
+- The contact form is a front-end demonstration only; it does not send an actual email.
+- JavaScript is kept to basic variables, arrays, loops, if/else, functions and DOM methods.
